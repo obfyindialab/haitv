@@ -1,4 +1,4 @@
-name: HaiTV Android CI & Release
+name: HaiTV Android CI & Release.
 
 on:
   push:
